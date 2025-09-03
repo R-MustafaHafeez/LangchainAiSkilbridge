@@ -1,0 +1,53 @@
+# FastAPI and Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database - MongoDB
+motor
+pymongo
+
+# Data Validation and Serialization
+pydantic[email]
+
+# Authentication and Security
+python-jose[cryptography]
+passlib[bcrypt]
+PyJWT
+
+# LangChain Core
+langchain
+langchain-core
+langchain-community
+
+# LangChain Model Providers
+langchain-google-genai
+langchain-openai
+langchain-anthropic
+
+# Google AI
+google-generativeai
+
+# OpenAI
+openai
+
+# Anthropic
+anthropic
+
+# Environment and Configuration
+python-dotenv
+
+# HTTP Requests (for tools)
+requests
+
+# Additional utilities
+aiofiles
+
+# For tool execution (optional)
+beautifulsoup4
+lxml
+
+# Development and Testing (optional)
+pytest
+pytest-asyncio
+httpx
